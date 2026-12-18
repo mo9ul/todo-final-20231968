@@ -1,5 +1,32 @@
-node_modules
-**/__pycache__
+# 버전 관리 · 비밀
+.git
+.github
+.gitignore
+.env
+.env.*
+
+# 테스트
+backend/spec
+backend/pytest.ini
 **/.pytest_cache
+**/__pycache__
+
+# 문서
+**/*.md
+**/*.pdf
+LICENSE
+
+# 빌드 산출물 · 로컬 환경
+node_modules
+**/node_modules
+client/dist
 backend/.venv
 backend/src/static
+
+# 이미지 빌드와 무관한 파일
+*.exe
+compose*.yml
+compose*.yaml
+GKE-*.yaml
+kind-*.yaml
+scripts
