@@ -18,7 +18,11 @@ export function Greeting() {
             );
     }, [lang]);
 
-    if (!greeting) return null;
-
-    return <h1 className="text-center mb-5">{greeting}</h1>;
+    // 화면 제목은 인사말과 상관없이 항상 표시한다
+    return (
+        <>
+            <h1 className="text-center mb-2">Final-20231968</h1>
+            {greeting && <p className="text-center text-muted mb-5">{greeting}</p>}
+        </>
+    );
 }
